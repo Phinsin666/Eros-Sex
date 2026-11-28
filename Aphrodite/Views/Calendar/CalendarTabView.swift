@@ -108,7 +108,7 @@ struct CalendarTabView: View {
     private var headerSection: some View {
         HStack(alignment: .center) {
             VStack(alignment: .leading, spacing: 2) {
-                Text(store.settings.discreetMode ? "生活手账" : "Aphrodite")
+                Text(store.settings.discreetMode ? "生活手账" : "Eros-Sex")
                     .font(.system(size: 26, weight: .bold, design: .serif))
                     .foregroundColor(theme.primaryText)
                 Text(monthTitle(displayedMonth))

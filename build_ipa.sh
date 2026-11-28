@@ -12,14 +12,14 @@ if ! command -v xcodegen >/dev/null 2>&1; then
   brew install xcodegen
 fi
 
-echo "==> Generating Aphrodite.xcodeproj..."
+echo "==> Generating ErosSex.xcodeproj..."
 xcodegen generate
 
 echo "==> Building Release iPhoneOS app (unsigned)..."
 rm -rf build dist
 xcodebuild \
-  -project Aphrodite.xcodeproj \
-  -scheme Aphrodite \
+  -project ErosSex.xcodeproj \
+  -scheme ErosSex \
   -configuration Release \
   -sdk iphoneos \
   -destination 'generic/platform=iOS' \
@@ -29,10 +29,10 @@ xcodebuild \
   CODE_SIGNING_ALLOWED=NO \
   build
 
-echo "==> Packaging Aphrodite-unsigned.ipa..."
+echo "==> Packaging Eros-Sex-unsigned.ipa..."
 mkdir -p dist/Payload
-cp -r build/Build/Products/Release-iphoneos/Aphrodite.app dist/Payload/
-rm -rf dist/Payload/Aphrodite.app/_CodeSignature
-(cd dist && zip -qry Aphrodite-unsigned.ipa Payload)
+cp -r build/Build/Products/Release-iphoneos/ErosSex.app dist/Payload/
+rm -rf dist/Payload/ErosSex.app/_CodeSignature
+(cd dist && zip -qry Eros-Sex-unsigned.ipa Payload)
 
-echo "==> Done! Output: $(pwd)/dist/Aphrodite-unsigned.ipa"
+echo "==> Done! Output: $(pwd)/dist/Eros-Sex-unsigned.ipa"

@@ -35,7 +35,7 @@ struct SettingsTabView: View {
                                     .foregroundColor(.white)
                             }
                             VStack(alignment: .leading, spacing: 3) {
-                                Text(store.settings.discreetMode ? "生活手账" : "Aphrodite")
+                                Text(store.settings.discreetMode ? "生活手账" : "Eros-Sex")
                                     .font(.headline)
                                     .foregroundColor(theme.primaryText)
                                 Text("纯本地隐私存储 · 共 \(store.records.count) 条记录")

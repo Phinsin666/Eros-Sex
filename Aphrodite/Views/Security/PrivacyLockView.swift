@@ -32,7 +32,7 @@ struct PrivacyLockView: View {
                             .foregroundColor(theme.accent)
                     }
 
-                    Text(store.settings.discreetMode ? "生活手账" : "Aphrodite")
+                    Text(store.settings.discreetMode ? "生活手账" : "Eros-Sex")
                         .font(.system(size: 24, weight: .bold, design: .serif))
                         .foregroundColor(theme.primaryText)
 
@@ -141,7 +141,7 @@ struct PrivacyLockView: View {
         let context = LAContext()
         var error: NSError?
         if context.canEvaluatePolicy(.deviceOwnerAuthenticationWithBiometrics, error: &error) {
-            context.evaluatePolicy(.deviceOwnerAuthenticationWithBiometrics, localizedReason: "解锁 Aphrodite 私密日历") { success, _ in
+            context.evaluatePolicy(.deviceOwnerAuthenticationWithBiometrics, localizedReason: "解锁 Eros-Sex 私密日历") { success, _ in
                 DispatchQueue.main.async {
                     if success {
                         onUnlock()

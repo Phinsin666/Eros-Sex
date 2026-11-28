@@ -1,6 +1,6 @@
-name: Aphrodite
+name: ErosSex
 options:
-  bundleIdPrefix: com.personal
+  bundleIdPrefix: com.phinsin
   deploymentTarget:
     iOS: "16.0"
   xcodeVersion: "16.0"
@@ -21,7 +21,7 @@ settings:
     CODE_SIGNING_ALLOWED: NO
 
 targets:
-  Aphrodite:
+  ErosSex:
     type: application
     platform: iOS
     deploymentTarget: "16.0"
@@ -34,16 +34,16 @@ targets:
       path: Aphrodite/Resources/Info.plist
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.personal.aphrodite.calendar
-        PRODUCT_NAME: Aphrodite
-        INFOPLIST_KEY_CFBundleDisplayName: Aphrodite
+        PRODUCT_BUNDLE_IDENTIFIER: com.phinsin.erossex
+        PRODUCT_NAME: ErosSex
+        INFOPLIST_KEY_CFBundleDisplayName: Eros-Sex
         LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks"
         ENABLE_BITCODE: NO
 schemes:
-  Aphrodite:
+  ErosSex:
     build:
       targets:
-        Aphrodite: all
+        ErosSex: all
     run:
       config: Debug
     archive:

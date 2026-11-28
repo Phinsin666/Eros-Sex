@@ -200,7 +200,7 @@ final class DataStore: ObservableObject {
         guard let data = try? encoder.encode(payload) else { return nil }
         let formatter = DateFormatter()
         formatter.dateFormat = "yyyyMMdd_HHmm"
-        let fileName = "Aphrodite_Backup_\(formatter.string(from: Date())).json"
+        let fileName = "ErosSex_Backup_\(formatter.string(from: Date())).json"
         let tempURL = fileManager.temporaryDirectory.appendingPathComponent(fileName)
         do {
             try data.write(to: tempURL, options: .atomic)
