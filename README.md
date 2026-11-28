@@ -1,51 +1,57 @@
-# Eros-Sex — 开源私密亲密生活日历 (iOS Native SwiftUI)
+# Eros-Sex
+
+**Open-source, privacy-first intimacy calendar & tracker for iOS (Native SwiftUI)**
+
+<p align="left">
+  <strong>English</strong> | <a href="README_zh.md">简体中文</a>
+</p>
 
 [![Build Unsigned IPA](https://github.com/Phinsin666/Eros-Sex/actions/workflows/build-ipa.yml/badge.svg)](https://github.com/Phinsin666/Eros-Sex/actions/workflows/build-ipa.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-E58C9D.svg)](LICENSE)
 [![Platform: iOS 16+](https://img.shields.io/badge/iOS-16.0%2B-9D7CD8.svg)]()
 
-**Eros-Sex** 是一款完全开源、纯原生 SwiftUI 编写的 iOS 亲密生活日历与健康记录应用（零第三方依赖，100% 本地沙盒存储，不联网、不收集任何隐私数据）。
+**Eros-Sex** is an open-source, pure native SwiftUI iOS app for privately tracking your intimate life and wellness habits. Built with **zero third-party dependencies** and **100% local on-device storage** — no servers, no analytics, no tracking.
 
-## 核心功能
+## Features
 
-- **亲密日历视图**：暗夜微醺 + 莫兰迪玫瑰/星夜紫视觉风格；月历以双色圆点区分「伴侣亲密」与「独处时光」，顶部实时展示本月次数、平均时长、平均评分与高潮率。
-- **双模式详尽记录**：
-  - **伴侣亲密模式**：伴侣、日期与时长、地点、保护措施、多选体位/姿势、发起方、结束方式、氛围与道具、双方高潮次数、事后心情、5 星评分、甜蜜时刻文字备注与本地私密照片。
-  - **独处时光模式**：支持记录独处活动、辅助内容/影片、道具与方式、高潮次数与心情评分。
-  - **快捷记录模板**：一键套用常用预设，并支持将任意表单存为自定义模板。
-- **呼吸光晕计时器**：实时计时，结束后一键带入开始时间与持续时长进入记录页。
-- **数据洞察与统计（Swift Charts）**：按本周 / 本月 / 本年 / 全部查看频率趋势图、活跃时段分布、偏爱地点、偏爱体位、保护措施占比与伴侣维度统计。
-- **隐私与安全**：
-  - 支持 **Face ID / Touch ID + 4 位数字密码锁**。
-  - 支持 **切后台自动模糊保护**（多任务卡片防窥）。
-  - 支持 **低调伪装文案**（将敏感标题切换为「生活手账 / 达成率」）。
-  - 支持 **JSON 一键导出备份与恢复**。
+- **Intimacy Calendar**: Minimalist dark-mode aesthetic with Morandi rose & velvet violet accents. Monthly calendar indicators distinguish **Couple** and **Solo** entries, paired with a monthly summary strip (total count, average duration, average rating, and orgasm rate).
+- **Detailed Dual-Mode Logging**:
+  - **Couple Mode**: Track partner, date & duration, location, protection/contraception, multiple positions, initiator, finish details, accessories/mood enhancers, orgasm counts for both partners, post-session mood, 5-star rating, notes, and private local photos ("Sweet Moments").
+  - **Solo Mode**: Log solo sessions with media usage, accessories/methods, orgasm count, mood, and rating.
+  - **Quick Templates**: Save and apply reusable presets in one tap.
+- **Breathing Glow Timer**: Built-in live session timer that automatically fills start time and duration into a new entry when finished.
+- **Analytics & Insights (Swift Charts)**: Filter by Week / Month / Year / All to explore frequency trends, active time-of-day distribution, favorite locations, positions, protection breakdown, and per-partner stats.
+- **Privacy & Security**:
+  - **Face ID / Touch ID + 4-digit passcode lock**.
+  - **Automatic blur shield** when switching apps in the background.
+  - **Discreet Mode** to replace sensitive headers with subtle everyday journal wording.
+  - **One-tap JSON Backup & Restore** via the iOS share sheet and Files app.
 
 ---
 
-## 下载与自签安装
+## Download & Sideload (IPA)
 
-1. 前往本仓库的 [Releases 页面](https://github.com/Phinsin666/Eros-Sex/releases) 下载最新的 `Eros-Sex-unsigned.ipa`。
-2. 使用任意 iOS 自签工具安装到 iPhone：
-   - **TrollStore（巨魔） / AltStore / SideStore / Sideloadly / 爱思助手 / 轻松签** 均可直接签名安装。
+1. Download the latest `Eros-Sex-unsigned.ipa` from the [Releases](https://github.com/Phinsin666/Eros-Sex/releases) page.
+2. Sideload and sign it onto your iPhone using your preferred tool:
+   - **TrollStore**, **AltStore**, **SideStore**, **Sideloadly**, **ESign**, or **Feather**.
 
-## 自行编译
+## Build from Source
 
-### 方式一：Fork 本仓库使用 GitHub Actions 云编译
-Fork 后在仓库的 **Actions** 页面手动触发 **Build Unsigned IPA**，即可在约 1 分钟内获得未签名 `.ipa`。
+### Option 1: GitHub Actions (No Mac/Xcode required)
+Fork this repository and trigger the **Build Unsigned IPA** workflow under the **Actions** tab to generate `Eros-Sex-unsigned.ipa` in ~1 minute.
 
-### 方式二：本地 Mac 编译（需安装 Xcode 16+）
+### Option 2: Local macOS Build (Xcode 16+)
 ```bash
 chmod +x build_ipa.sh
 ./build_ipa.sh
 ```
-编译产物输出在 `dist/Eros-Sex-unsigned.ipa`。
+The unsigned IPA will be generated at `dist/Eros-Sex-unsigned.ipa`.
 
-## 隐私与免责声明
+## Privacy & Disclaimer
 
-- 本应用不包含任何网络请求或第三方统计 SDK，所有记录与照片均仅保存在设备本地沙盒中。
-- 请定期使用应用内「设置 → 导出 JSON 备份文件」做好数据备份，以防卸载或重签导致数据丢失。
+- This app makes **zero network requests** and includes **no third-party SDKs**. All records and photos remain strictly inside your device's local sandbox.
+- Please regularly back up your data via **Settings → Export JSON Backup** before reinstalling or re-signing the app.
 
 ## License
 
-MIT License © 2026 Phinsin666
+MIT License © 2026 [Phinsin666](https://github.com/Phinsin666)
